@@ -1,36 +1,54 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 341,
-    "versionName": "0.2.341",
+    "versionCode": 342,
+    "versionName": "0.2.342",
     "title": "What's new in AirTracker",
-    "publishedAt": "2026-12-07T13:29:29Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.341",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.341/jac-air-tracker-0.2.341.apk",
+    "publishedAt": "2026-12-07T23:13:52Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.342",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.342/jac-air-tracker-0.2.342.apk",
     "updates": [
       {
-        "title": "Flight maps",
-        "body": "List and Grid now share a vertical toolbar for Route, Follow, Trail, and the 3D aircraft preview. Tap Layers to choose Default, Satellite, or Terrain and switch between 2D and 3D."
+        "title": "Software Update",
+        "body": "The redesigned page has a new header for light and dark mode. Expand What's New to read the release notes."
       },
       {
-        "title": "Pinned flights",
-        "body": "After its arrival announcement, a flight moves to the Arrived section and frees up a pin. Pin up to three flights each on Arrivals and Departures, or enable More pinned flights in Settings for up to ten per page. Swipe across the row to see more."
-      },
-      {
-        "title": "Home camera",
-        "body": "A clearer glass pill shows the photo time and refresh countdown, with rolling digits as the numbers change."
-      },
-      {
-        "title": "Bottom navigation",
-        "body": "Improved iOS-style glass on Home and Flights."
-      },
-      {
-        "title": "Uber Driver",
-        "body": "Redesigned the page to make driver tools easier to find."
+        "title": "App improvements",
+        "body": "Fixed a layout issue when returning to Settings. The bottom bar now appears as Software Update closes."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 341,
+      "versionName": "0.2.341",
+      "title": "What's new in AirTracker",
+      "publishedAt": "2026-12-07T13:29:29Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.341",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.341/jac-air-tracker-0.2.341.apk",
+      "updates": [
+        {
+          "title": "Flight maps",
+          "body": "List and Grid now share a vertical toolbar for Route, Follow, Trail, and the 3D aircraft preview. Tap Layers to choose Default, Satellite, or Terrain and switch between 2D and 3D."
+        },
+        {
+          "title": "Pinned flights",
+          "body": "After its arrival announcement, a flight moves to the Arrived section and frees up a pin. Pin up to three flights each on Arrivals and Departures, or enable More pinned flights in Settings for up to ten per page. Swipe across the row to see more."
+        },
+        {
+          "title": "Home camera",
+          "body": "A clearer glass pill shows the photo time and refresh countdown, with rolling digits as the numbers change."
+        },
+        {
+          "title": "Bottom navigation",
+          "body": "Improved iOS-style glass on Home and Flights."
+        },
+        {
+          "title": "Uber Driver",
+          "body": "Redesigned the page to make driver tools easier to find."
+        }
+      ]
+    },
     {
       "versionCode": 340,
       "versionName": "0.2.340",
@@ -120,40 +138,6 @@
         {
           "title": "Pinned Flights",
           "body": "Circular pins show live progress and a smoke glow on refresh. Follow up to three flights, or up to ten with More pinned flights in Settings."
-        }
-      ]
-    },
-    {
-      "versionCode": 336,
-      "versionName": "0.2.336",
-      "title": "What’s New in AirTracker 0.2.336",
-      "publishedAt": "2026-11-17T03:09:09Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.336",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.336/jac-air-tracker-0.2.336.apk",
-      "updates": [
-        {
-          "title": "Camera Photo Times",
-          "body": "See the time printed on the Main, North, and South camera photos in the Home refresh pill."
-        },
-        {
-          "title": "App Icons",
-          "body": "Browse 69 new styles grouped by color and design, with a preview of the icons right in Settings."
-        },
-        {
-          "title": "App Themes",
-          "body": "Preview themes in light and dark, then apply your choice across Home, Settings, and Flights."
-        },
-        {
-          "title": "Bottom Tabs",
-          "body": "The glass pill glides toward your finger on Home and Flights. Lift to open the tab underneath."
-        },
-        {
-          "title": "Briefing",
-          "body": "Open Flights and refresh sit closer together with a smoother glass edge."
-        },
-        {
-          "title": "Flights",
-          "body": "See flights left today, jump to arrivals, and filter cancelled or diverted flights."
         }
       ]
     }
