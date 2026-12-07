@@ -1,44 +1,74 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 340,
-    "versionName": "0.2.340",
-    "title": "Welcome to the new AirTracker",
-    "publishedAt": "2026-12-02T12:13:36Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.340",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.340/jac-air-tracker-0.2.340.apk",
+    "versionCode": 341,
+    "versionName": "0.2.341",
+    "title": "What's new in AirTracker",
+    "publishedAt": "2026-12-07T13:29:29Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.341",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.341/jac-air-tracker-0.2.341.apk",
     "updates": [
       {
-        "title": "Welcome to the new AirTracker",
-        "body": "Home has a fresh look. Open the menu beside the tabs to jump to Flights, your latest camera view, or your profile."
+        "title": "Flight maps",
+        "body": "List and Grid now share a vertical toolbar for Route, Follow, Trail, and the 3D aircraft preview. Tap Layers to choose Default, Satellite, or Terrain and switch between 2D and 3D."
       },
       {
-        "title": "See your flight on the map",
-        "body": "Tap the map on a flight card to see its route. When a position is available, tap Follow to keep the plane in view."
+        "title": "Pinned flights",
+        "body": "After its arrival announcement, a flight moves to the Arrived section and frees up a pin. Pin up to three flights each on Arrivals and Departures, or enable More pinned flights in Settings for up to ten per page. Swipe across the row to see more."
       },
       {
-        "title": "Pick your favorite view",
-        "body": "Choose a flat map or explore in 3D. AirTracker remembers your map style for the next flight."
+        "title": "Home camera",
+        "body": "A clearer glass pill shows the photo time and refresh countdown, with rolling digits as the numbers change."
       },
       {
-        "title": "Weather at a glance",
-        "body": "Check Welcome or Alerts for the airport temperature. The animated weather icon shows when it’s snowing, raining, or foggy."
+        "title": "Bottom navigation",
+        "body": "Improved iOS-style glass on Home and Flights."
       },
       {
-        "title": "Make the glass your own",
-        "body": "In Settings, open Liquid Glass to give the tabs a little color or keep them clear."
-      },
-      {
-        "title": "Catch up on camera views",
-        "body": "Open the Live Cameras menu to switch from the live view to earlier images."
-      },
-      {
-        "title": "Organize your notes",
-        "body": "Name a folder, pick an icon, and choose a group without losing what you’ve typed."
+        "title": "Uber Driver",
+        "body": "Redesigned the page to make driver tools easier to find."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 340,
+      "versionName": "0.2.340",
+      "title": "Welcome to the new AirTracker",
+      "publishedAt": "2026-12-02T12:13:36Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.340",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.340/jac-air-tracker-0.2.340.apk",
+      "updates": [
+        {
+          "title": "Welcome to the new AirTracker",
+          "body": "Home has a fresh look. Open the menu beside the tabs to jump to Flights, your latest camera view, or your profile."
+        },
+        {
+          "title": "See your flight on the map",
+          "body": "Tap the map on a flight card to see its route. When a position is available, tap Follow to keep the plane in view."
+        },
+        {
+          "title": "Pick your favorite view",
+          "body": "Choose a flat map or explore in 3D. AirTracker remembers your map style for the next flight."
+        },
+        {
+          "title": "Weather at a glance",
+          "body": "Check Welcome or Alerts for the airport temperature. The animated weather icon shows when it’s snowing, raining, or foggy."
+        },
+        {
+          "title": "Make the glass your own",
+          "body": "In Settings, open Liquid Glass to give the tabs a little color or keep them clear."
+        },
+        {
+          "title": "Catch up on camera views",
+          "body": "Open the Live Cameras menu to switch from the live view to earlier images."
+        },
+        {
+          "title": "Organize your notes",
+          "body": "Name a folder, pick an icon, and choose a group without losing what you’ve typed."
+        }
+      ]
+    },
     {
       "versionCode": 338,
       "versionName": "0.2.338",
@@ -124,28 +154,6 @@
         {
           "title": "Flights",
           "body": "See flights left today, jump to arrivals, and filter cancelled or diverted flights."
-        }
-      ]
-    },
-    {
-      "versionCode": 335,
-      "versionName": "0.2.335",
-      "title": "What’s New in AirTracker 0.2.335",
-      "publishedAt": "2026-11-04T11:47:20Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.335",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.335/jac-air-tracker-0.2.335.apk",
-      "updates": [
-        {
-          "title": "Liquid Glass",
-          "body": "A redesigned floating panel with Adaptive, Effects and Colour tabs. Choose a tint colour, fine-tune your glass and reset to defaults. Light and dark modes remember their own appearance."
-        },
-        {
-          "title": "Notes & Folders",
-          "body": "Folders now open in List view by default, with an improved layout."
-        },
-        {
-          "title": "Appearance",
-          "body": "New Home, Briefing and Menu icons, plus updated Liquid Glass colours."
         }
       ]
     }
