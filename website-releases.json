@@ -1,24 +1,46 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 342,
-    "versionName": "0.2.342",
-    "title": "What's new in AirTracker",
-    "publishedAt": "2026-12-07T23:13:52Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.342",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.342/jac-air-tracker-0.2.342.apk",
+    "versionCode": 343,
+    "versionName": "0.2.343",
+    "title": "What's new in AirTracker 0.2.343",
+    "publishedAt": "2026-12-09T00:29:59Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.343",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.343/jac-air-tracker-0.2.343.apk",
     "updates": [
       {
-        "title": "Software Update",
-        "body": "The redesigned page has a new header for light and dark mode. Expand What's New to read the release notes."
+        "title": "Liquid Glass",
+        "body": "Clear glass keeps its refraction with less blur. Text on glass sheets uses a soft shadow for readability in both light and dark appearance."
       },
       {
-        "title": "App improvements",
-        "body": "Fixed a layout issue when returning to Settings. The bottom bar now appears as Software Update closes."
+        "title": "Theme controls",
+        "body": "Switch thumbs stay visible during quick taps. Selected options stand out more in dark appearance, and the Colours section now uses the shorter labels Style and Varied."
+      },
+      {
+        "title": "Previous changelogs",
+        "body": "Open the Software Update menu to read the last three release notes, even offline."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 342,
+      "versionName": "0.2.342",
+      "title": "What's new in AirTracker",
+      "publishedAt": "2026-12-07T23:13:52Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.342",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.342/jac-air-tracker-0.2.342.apk",
+      "updates": [
+        {
+          "title": "Software Update",
+          "body": "The redesigned page has a new header for light and dark mode. Expand What's New to read the release notes."
+        },
+        {
+          "title": "App improvements",
+          "body": "Fixed a layout issue when returning to Settings. The bottom bar now appears as Software Update closes."
+        }
+      ]
+    },
     {
       "versionCode": 341,
       "versionName": "0.2.341",
@@ -84,60 +106,6 @@
         {
           "title": "Organize your notes",
           "body": "Name a folder, pick an icon, and choose a group without losing what you’ve typed."
-        }
-      ]
-    },
-    {
-      "versionCode": 338,
-      "versionName": "0.2.338",
-      "title": "What’s New in AirTracker 0.2.338",
-      "publishedAt": "2026-11-25T23:22:25Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.338",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.338/jac-air-tracker-0.2.338.apk",
-      "updates": [
-        {
-          "title": "Liquid Glass",
-          "body": "Tap or drag the glass selection to switch tabs. Menus expand from their buttons and close back into them. Fixed an issue that prevented the Home and Flights menus from opening."
-        },
-        {
-          "title": "Notes",
-          "body": "Organize folders into groups, use quick actions to copy, edit, and share, and browse images, audio, and video in Media."
-        },
-        {
-          "title": "PDF Preview and Save",
-          "body": "Preview a note or folder as a PDF with text and photos, then save it to a location you choose."
-        },
-        {
-          "title": "App Icons",
-          "body": "Choose from six Clean Glass app icons and see more icon previews in Settings."
-        },
-        {
-          "title": "Live Cameras",
-          "body": "A refreshed camera layout, camera ordering, and a dedicated Personal Cameras page."
-        },
-        {
-          "title": "Camera Setup",
-          "body": "Add supported camera brands, YouTube sources, and Yellowstone webcams."
-        },
-        {
-          "title": "Camera Controls",
-          "body": "More controls for supported cameras, including stream quality, battery history, and privacy masks."
-        },
-        {
-          "title": "Recordings",
-          "body": "Browse recordings by date and timeline, with improved audio and saved photo and video browsing."
-        },
-        {
-          "title": "Archive & Playback",
-          "body": "Browse archive photos by camera group, see photo counts, search by date and time, and use fullscreen playback."
-        },
-        {
-          "title": "Flights",
-          "body": "Clearer section bars and an Arrivals shortcut. Departed flights stay visible."
-        },
-        {
-          "title": "Pinned Flights",
-          "body": "Circular pins show live progress and a smoke glow on refresh. Follow up to three flights, or up to ten with More pinned flights in Settings."
         }
       ]
     }
