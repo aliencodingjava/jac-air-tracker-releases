@@ -1,28 +1,42 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 343,
-    "versionName": "0.2.343",
-    "title": "What's new in AirTracker 0.2.343",
-    "publishedAt": "2026-12-09T00:29:59Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.343",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.343/jac-air-tracker-0.2.343.apk",
+    "versionCode": 345,
+    "versionName": "0.2.345",
+    "title": "What's new in AirTracker 0.2.345",
+    "publishedAt": "2026-12-09T02:31:43Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.345",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.345/jac-air-tracker-0.2.345.apk",
     "updates": [
       {
-        "title": "Liquid Glass",
-        "body": "Clear glass keeps its refraction with less blur. Text on glass sheets uses a soft shadow for readability in both light and dark appearance."
-      },
-      {
-        "title": "Theme controls",
-        "body": "Switch thumbs stay visible during quick taps. Selected options stand out more in dark appearance, and the Colours section now uses the shorter labels Style and Varied."
-      },
-      {
         "title": "Previous changelogs",
-        "body": "Open the Software Update menu to read the last three release notes, even offline."
+        "body": "Software Update now shows a Previous changelogs card below Last update. Tap it to read the full notes for the last three releases, even offline."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 343,
+      "versionName": "0.2.343",
+      "title": "What's new in AirTracker 0.2.343",
+      "publishedAt": "2026-12-09T00:29:59Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.343",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.343/jac-air-tracker-0.2.343.apk",
+      "updates": [
+        {
+          "title": "Liquid Glass",
+          "body": "Clear glass keeps its refraction with less blur. Text on glass sheets uses a soft shadow for readability in both light and dark appearance."
+        },
+        {
+          "title": "Theme controls",
+          "body": "Switch thumbs stay visible during quick taps. Selected options stand out more in dark appearance, and the Colours section now uses the shorter labels Style and Varied."
+        },
+        {
+          "title": "Previous changelogs",
+          "body": "Open the Software Update menu to read the last three release notes, even offline."
+        }
+      ]
+    },
     {
       "versionCode": 342,
       "versionName": "0.2.342",
@@ -68,44 +82,6 @@
         {
           "title": "Uber Driver",
           "body": "Redesigned the page to make driver tools easier to find."
-        }
-      ]
-    },
-    {
-      "versionCode": 340,
-      "versionName": "0.2.340",
-      "title": "Welcome to the new AirTracker",
-      "publishedAt": "2026-12-02T12:13:36Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.340",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.340/jac-air-tracker-0.2.340.apk",
-      "updates": [
-        {
-          "title": "Welcome to the new AirTracker",
-          "body": "Home has a fresh look. Open the menu beside the tabs to jump to Flights, your latest camera view, or your profile."
-        },
-        {
-          "title": "See your flight on the map",
-          "body": "Tap the map on a flight card to see its route. When a position is available, tap Follow to keep the plane in view."
-        },
-        {
-          "title": "Pick your favorite view",
-          "body": "Choose a flat map or explore in 3D. AirTracker remembers your map style for the next flight."
-        },
-        {
-          "title": "Weather at a glance",
-          "body": "Check Welcome or Alerts for the airport temperature. The animated weather icon shows when it’s snowing, raining, or foggy."
-        },
-        {
-          "title": "Make the glass your own",
-          "body": "In Settings, open Liquid Glass to give the tabs a little color or keep them clear."
-        },
-        {
-          "title": "Catch up on camera views",
-          "body": "Open the Live Cameras menu to switch from the live view to earlier images."
-        },
-        {
-          "title": "Organize your notes",
-          "body": "Name a folder, pick an icon, and choose a group without losing what you’ve typed."
         }
       ]
     }
