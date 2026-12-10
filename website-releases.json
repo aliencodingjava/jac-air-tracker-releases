@@ -1,32 +1,46 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 346,
-    "versionName": "0.2.346",
-    "title": "What's new in AirTracker 0.2.346",
-    "publishedAt": "2026-12-10T13:39:27Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.346",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.346/jac-air-tracker-0.2.346.apk",
+    "versionCode": 347,
+    "versionName": "0.2.347",
+    "title": "What's new in AirTracker 0.2.347",
+    "publishedAt": "2026-12-10T15:04:54Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.347",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.347/jac-air-tracker-0.2.347.apk",
     "updates": [
       {
-        "title": "Flight alerts",
-        "body": "Expand a flight alert to see the flight status, gates, aircraft type, and scheduled and updated times when available."
-      },
-      {
-        "title": "Arrival sounds",
-        "body": "Choose from more arrival sounds and preview them from the Arrivals menu."
-      },
-      {
-        "title": "Music wave",
-        "body": "Turn on Music wave in Settings to see a waveform in the Home camera timer while music plays on your device."
-      },
-      {
-        "title": "Snowfall",
-        "body": "See animated snow in the Briefing header and the Alerts weather widget during snowy conditions and on select winter holidays."
+        "title": "Games on Home",
+        "body": "Open Games from Home to play Ramp Shift Beta, Sky Blaster, Gridland, 2048, and the other offline puzzles."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 346,
+      "versionName": "0.2.346",
+      "title": "What's new in AirTracker 0.2.346",
+      "publishedAt": "2026-12-10T13:39:27Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.346",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.346/jac-air-tracker-0.2.346.apk",
+      "updates": [
+        {
+          "title": "Flight alerts",
+          "body": "Expand a flight alert to see the flight status, gates, aircraft type, and scheduled and updated times when available."
+        },
+        {
+          "title": "Arrival sounds",
+          "body": "Choose from more arrival sounds and preview them from the Arrivals menu."
+        },
+        {
+          "title": "Music wave",
+          "body": "Turn on Music wave in Settings to see a waveform in the Home camera timer while music plays on your device."
+        },
+        {
+          "title": "Snowfall",
+          "body": "See animated snow in the Briefing header and the Alerts weather widget during snowy conditions and on select winter holidays."
+        }
+      ]
+    },
     {
       "versionCode": 345,
       "versionName": "0.2.345",
@@ -60,24 +74,6 @@
         {
           "title": "Previous changelogs",
           "body": "Open the Software Update menu to read the last three release notes, even offline."
-        }
-      ]
-    },
-    {
-      "versionCode": 342,
-      "versionName": "0.2.342",
-      "title": "What's new in AirTracker",
-      "publishedAt": "2026-12-07T23:13:52Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.342",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.342/jac-air-tracker-0.2.342.apk",
-      "updates": [
-        {
-          "title": "Software Update",
-          "body": "The redesigned page has a new header for light and dark mode. Expand What's New to read the release notes."
-        },
-        {
-          "title": "App improvements",
-          "body": "Fixed a layout issue when returning to Settings. The bottom bar now appears as Software Update closes."
         }
       ]
     }
