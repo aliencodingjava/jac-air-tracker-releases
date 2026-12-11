@@ -1,20 +1,54 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 347,
-    "versionName": "0.2.347",
-    "title": "What's new in AirTracker 0.2.347",
-    "publishedAt": "2026-12-10T15:04:54Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.347",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.347/jac-air-tracker-0.2.347.apk",
+    "versionCode": 348,
+    "versionName": "0.2.348",
+    "title": "What's new in AirTracker 0.2.348",
+    "publishedAt": "2026-12-11T08:56:02Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.348",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.348/jac-air-tracker-0.2.348.apk",
     "updates": [
       {
-        "title": "Games on Home",
-        "body": "Open Games from Home to play Ramp Shift Beta, Sky Blaster, Gridland, 2048, and the other offline puzzles."
+        "title": "Arcade games",
+        "body": "Open Games from Home to play Tetris, stack crates in Cargo Drop, or guide a ball through a 3D tower in TowerJumper."
+      },
+      {
+        "title": "Tetris and Snake",
+        "body": "Open the three-dot menu in Tetris to switch to Snake or choose Tetris Theme or Arcade music. Both games use glass buttons with haptic feedback. Snake plays a sound and vibrates when it eats."
+      },
+      {
+        "title": "Ramp Shift Beta career",
+        "body": "Keep dispatching flights across shifts, reach 10 airport ranks, and unlock new aircraft. Upgrade your crew, equipment, and dispatch to earn more credits."
+      },
+      {
+        "title": "Daily rewards and quizzes",
+        "body": "Build a seven-day check-in streak, complete the Daily Turnaround, and earn credits with the Airport Code and Aviation quizzes."
+      },
+      {
+        "title": "Daily boosts and energy upgrades",
+        "body": "Claim a free energy refill and a double-credits boost each day. Spend credits to increase energy capacity or recharge faster."
+      },
+      {
+        "title": "App update notifications",
+        "body": "Improved delivery of new-version alerts while AirTracker is in the background."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 347,
+      "versionName": "0.2.347",
+      "title": "What's new in AirTracker 0.2.347",
+      "publishedAt": "2026-12-10T15:04:54Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.347",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.347/jac-air-tracker-0.2.347.apk",
+      "updates": [
+        {
+          "title": "Games on Home",
+          "body": "Open Games from Home to play Ramp Shift Beta, Sky Blaster, Gridland, 2048, and the other offline puzzles."
+        }
+      ]
+    },
     {
       "versionCode": 346,
       "versionName": "0.2.346",
@@ -52,28 +86,6 @@
         {
           "title": "Previous changelogs",
           "body": "Software Update now shows a Previous changelogs card below Last update. Tap it to read the full notes for the last three releases, even offline."
-        }
-      ]
-    },
-    {
-      "versionCode": 343,
-      "versionName": "0.2.343",
-      "title": "What's new in AirTracker 0.2.343",
-      "publishedAt": "2026-12-09T00:29:59Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.343",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.343/jac-air-tracker-0.2.343.apk",
-      "updates": [
-        {
-          "title": "Liquid Glass",
-          "body": "Clear glass keeps its refraction with less blur. Text on glass sheets uses a soft shadow for readability in both light and dark appearance."
-        },
-        {
-          "title": "Theme controls",
-          "body": "Switch thumbs stay visible during quick taps. Selected options stand out more in dark appearance, and the Colours section now uses the shorter labels Style and Varied."
-        },
-        {
-          "title": "Previous changelogs",
-          "body": "Open the Software Update menu to read the last three release notes, even offline."
         }
       ]
     }
