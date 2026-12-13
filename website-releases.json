@@ -1,40 +1,74 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 348,
-    "versionName": "0.2.348",
-    "title": "What's new in AirTracker 0.2.348",
-    "publishedAt": "2026-12-11T08:56:02Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.348",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.348/jac-air-tracker-0.2.348.apk",
+    "versionCode": 349,
+    "versionName": "0.2.349",
+    "title": "What's new in AirTracker 0.2.349",
+    "publishedAt": "2026-12-13T10:53:20Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.349",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.349/jac-air-tracker-0.2.349.apk",
     "updates": [
       {
-        "title": "Arcade games",
-        "body": "Open Games from Home to play Tetris, stack crates in Cargo Drop, or guide a ball through a 3D tower in TowerJumper."
+        "title": "Ramp Shift Beta v2.0",
+        "body": "Build your career across 100 levels. Open new routes, collect 32 crew skins and fly everything from a trainer to a UFO."
       },
       {
-        "title": "Tetris and Snake",
-        "body": "Open the three-dot menu in Tetris to switch to Snake or choose Tetris Theme or Arcade music. Both games use glass buttons with haptic feedback. Snake plays a sound and vibrates when it eats."
+        "title": "Daily challenges",
+        "body": "Send an airport code in Morse or upgrade the three daily combo cards. Check the badges to see which rewards are ready to collect."
       },
       {
-        "title": "Ramp Shift Beta career",
-        "body": "Keep dispatching flights across shifts, reach 10 airport ranks, and unlock new aircraft. Upgrade your crew, equipment, and dispatch to earn more credits."
+        "title": "Gate Match",
+        "body": "Find matching airport icons behind numbered gates. Choose from 6 to 20 pairs and earn up to three stars on each board."
       },
       {
-        "title": "Daily rewards and quizzes",
-        "body": "Build a seven-day check-in streak, complete the Daily Turnaround, and earn credits with the Airport Code and Aviation quizzes."
+        "title": "More puzzle sizes",
+        "body": "Play 2048 on boards from 3×3 to 6×6. Choose a board size or difficulty in Fifteen, Mines, Net, Solo and Untangle."
       },
       {
-        "title": "Daily boosts and energy upgrades",
-        "body": "Claim a free energy refill and a double-credits boost each day. Spend credits to increase energy capacity or recharge faster."
+        "title": "Cargo Drop",
+        "body": "Hold a crate for later and swap it back when it fits. The controls now respond with sound and vibration."
       },
       {
-        "title": "App update notifications",
-        "body": "Improved delivery of new-version alerts while AirTracker is in the background."
+        "title": "Tetris",
+        "body": "Paused games stay saved until you resume. The music plays once per game."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 348,
+      "versionName": "0.2.348",
+      "title": "What's new in AirTracker 0.2.348",
+      "publishedAt": "2026-12-11T08:56:02Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.348",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.348/jac-air-tracker-0.2.348.apk",
+      "updates": [
+        {
+          "title": "Arcade games",
+          "body": "Open Games from Home to play Tetris, stack crates in Cargo Drop, or guide a ball through a 3D tower in TowerJumper."
+        },
+        {
+          "title": "Tetris and Snake",
+          "body": "Open the three-dot menu in Tetris to switch to Snake or choose Tetris Theme or Arcade music. Both games use glass buttons with haptic feedback. Snake plays a sound and vibrates when it eats."
+        },
+        {
+          "title": "Ramp Shift Beta career",
+          "body": "Keep dispatching flights across shifts, reach 10 airport ranks, and unlock new aircraft. Upgrade your crew, equipment, and dispatch to earn more credits."
+        },
+        {
+          "title": "Daily rewards and quizzes",
+          "body": "Build a seven-day check-in streak, complete the Daily Turnaround, and earn credits with the Airport Code and Aviation quizzes."
+        },
+        {
+          "title": "Daily boosts and energy upgrades",
+          "body": "Claim a free energy refill and a double-credits boost each day. Spend credits to increase energy capacity or recharge faster."
+        },
+        {
+          "title": "App update notifications",
+          "body": "Improved delivery of new-version alerts while AirTracker is in the background."
+        }
+      ]
+    },
     {
       "versionCode": 347,
       "versionName": "0.2.347",
@@ -72,20 +106,6 @@
         {
           "title": "Snowfall",
           "body": "See animated snow in the Briefing header and the Alerts weather widget during snowy conditions and on select winter holidays."
-        }
-      ]
-    },
-    {
-      "versionCode": 345,
-      "versionName": "0.2.345",
-      "title": "What's new in AirTracker 0.2.345",
-      "publishedAt": "2026-12-09T02:31:43Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.345",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.345/jac-air-tracker-0.2.345.apk",
-      "updates": [
-        {
-          "title": "Previous changelogs",
-          "body": "Software Update now shows a Previous changelogs card below Last update. Tap it to read the full notes for the last three releases, even offline."
         }
       ]
     }
