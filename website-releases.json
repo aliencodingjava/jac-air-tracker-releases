@@ -1,40 +1,82 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 350,
-    "versionName": "0.2.350",
-    "title": "What's new in AirTracker 0.2.350",
-    "publishedAt": "2026-12-14T12:38:08Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.350",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.350/jac-air-tracker-0.2.350.apk",
+    "versionCode": 351,
+    "versionName": "0.2.351",
+    "title": "What's new in AirTracker 0.2.351",
+    "publishedAt": "2026-12-15T01:35:24Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.351",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.351/jac-air-tracker-0.2.351.apk",
     "updates": [
       {
-        "title": "Ramp Shift Beta v2.1",
-        "body": "A snowstorm has stranded 27 passengers. Open Flight 27 in My airport and help Skye bring them home across 13 chapters."
+        "title": "Ramp Shift v2.2",
+        "body": "Choose Wi-Fi only or allow cellular data to download game art and music. If the connection drops, you keep all verified files."
       },
       {
-        "title": "CEO Room and Office",
-        "body": "Check messages and inventory in the CEO Room. In the Office, compare candidates, hire crew and assign each person to a post."
+        "title": "Continue on another phone",
+        "body": "Wait for “Cloud saved” before switching phones. Sign in with the same AirTracker profile. If you see two games, compare them and choose which to keep."
       },
       {
-        "title": "Shop and Events",
-        "body": "Spend gold in the Shop to extend offline earnings. Join weekly events and monthly seasons to earn keys and unlock aircraft."
+        "title": "Daily challenges",
+        "body": "Claim your check-in reward, send a different airport code in Morse each day and earn credits by answering two quiz questions."
       },
       {
-        "title": "Daily JAC arrivals",
-        "body": "Find the right origin on the saved arrivals board for 250 credits. Collect a golden key after the first confirmed landing of the day."
+        "title": "Daily combo",
+        "body": "Match three symbols in order using cards or play from memory. Upgrade any of the 32 cards to increase flight bonuses and hourly earnings."
       },
       {
-        "title": "Weather and music",
-        "body": "Tap the JAC temperature to preview 12 animated skies and their music. Prefer a cozy start? Choose Fireplace Holiday in the CEO Room."
+        "title": "Surprise boxes",
+        "body": "Open one free box a day. Earn extra boxes at 10 and 20 flights and when you claim your Daily combo reward. Open them before midnight."
       },
       {
-        "title": "Follow the badges",
-        "body": "Red badges lead you to unread messages, tasks and rewards. The gold NEW label disappears the first time you open a feature."
+        "title": "Flight 27 and tap controls",
+        "body": "Open Flight 27 beside your aircraft name. Try four tap sounds in Settings and turn on vibration for a short buzz with each tap."
+      },
+      {
+        "title": "Restarting your game",
+        "body": "Restart now clears all progress, including crew skins and upgrades. Your settings stay. Once synced, the reset applies to every device on this profile."
+      },
+      {
+        "title": "Swipe back to Games",
+        "body": "When you open Tetris, Cargo Drop, TowerJumper or 2048 from Games, swipe back to return to the list."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 350,
+      "versionName": "0.2.350",
+      "title": "What's new in AirTracker 0.2.350",
+      "publishedAt": "2026-12-14T12:38:08Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.350",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.350/jac-air-tracker-0.2.350.apk",
+      "updates": [
+        {
+          "title": "Ramp Shift Beta v2.1",
+          "body": "A snowstorm has stranded 27 passengers. Open Flight 27 in My airport and help Skye bring them home across 13 chapters."
+        },
+        {
+          "title": "CEO Room and Office",
+          "body": "Check messages and inventory in the CEO Room. In the Office, compare candidates, hire crew and assign each person to a post."
+        },
+        {
+          "title": "Shop and Events",
+          "body": "Spend gold in the Shop to extend offline earnings. Join weekly events and monthly seasons to earn keys and unlock aircraft."
+        },
+        {
+          "title": "Daily JAC arrivals",
+          "body": "Find the right origin on the saved arrivals board for 250 credits. Collect a golden key after the first confirmed landing of the day."
+        },
+        {
+          "title": "Weather and music",
+          "body": "Tap the JAC temperature to preview 12 animated skies and their music. Prefer a cozy start? Choose Fireplace Holiday in the CEO Room."
+        },
+        {
+          "title": "Follow the badges",
+          "body": "Red badges lead you to unread messages, tasks and rewards. The gold NEW label disappears the first time you open a feature."
+        }
+      ]
+    },
     {
       "versionCode": 349,
       "versionName": "0.2.349",
@@ -100,20 +142,6 @@
         {
           "title": "App update notifications",
           "body": "Improved delivery of new-version alerts while AirTracker is in the background."
-        }
-      ]
-    },
-    {
-      "versionCode": 347,
-      "versionName": "0.2.347",
-      "title": "What's new in AirTracker 0.2.347",
-      "publishedAt": "2026-12-10T15:04:54Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.347",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.347/jac-air-tracker-0.2.347.apk",
-      "updates": [
-        {
-          "title": "Games on Home",
-          "body": "Open Games from Home to play Ramp Shift Beta, Sky Blaster, Gridland, 2048, and the other offline puzzles."
         }
       ]
     }
