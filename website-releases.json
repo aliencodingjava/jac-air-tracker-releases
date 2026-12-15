@@ -1,48 +1,94 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 351,
-    "versionName": "0.2.351",
-    "title": "What's new in AirTracker 0.2.351",
-    "publishedAt": "2026-12-15T01:35:24Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.351",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.351/jac-air-tracker-0.2.351.apk",
+    "versionCode": 352,
+    "versionName": "0.2.352",
+    "title": "What's new in AirTracker 0.2.352",
+    "publishedAt": "2026-12-15T10:42:33Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.352",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.352/jac-air-tracker-0.2.352.apk",
     "updates": [
       {
-        "title": "Ramp Shift v2.2",
-        "body": "Choose Wi-Fi only or allow cellular data to download game art and music. If the connection drops, you keep all verified files."
+        "title": "Ramp Shift v2.3",
+        "body": "A new event starts every 3 hours in Live. Choose Computers to compete against 49 pilots labeled “Computer” on the leaderboard."
       },
       {
-        "title": "Continue on another phone",
-        "body": "Wait for “Cloud saved” before switching phones. Sign in with the same AirTracker profile. If you see two games, compare them and choose which to keep."
+        "title": "Series and Calendar",
+        "body": "Take on 12 repeatable challenges across three series. Collect each reward to unlock the next challenge, or open Calendar for weekly events and monthly seasons."
       },
       {
-        "title": "Daily challenges",
-        "body": "Claim your check-in reward, send a different airport code in Morse each day and earn credits by answering two quiz questions."
+        "title": "Pinned flights",
+        "body": "Tap the star on a flight card to pin its route and time in a circle at the top of the board. Unpin it to return the card to the list."
       },
       {
-        "title": "Daily combo",
-        "body": "Match three symbols in order using cards or play from memory. Upgrade any of the 32 cards to increase flight bonuses and hourly earnings."
+        "title": "Flight stacks",
+        "body": "Tap Landed, Departed or Tomorrow to expand or collapse the stack. In grid view, each flight has its own card, with landed flights highlighted in green."
       },
       {
-        "title": "Surprise boxes",
-        "body": "Open one free box a day. Earn extra boxes at 10 and 20 flights and when you claim your Daily combo reward. Open them before midnight."
+        "title": "Alerts and JAC flight activity",
+        "body": "Expand an alert to see gate and timing details grouped by flight. Choose a date on the chart to compare arrivals, departures, delays and cancellations."
       },
       {
-        "title": "Flight 27 and tap controls",
-        "body": "Open Flight 27 beside your aircraft name. Try four tap sounds in Settings and turn on vibration for a short buzz with each tap."
+        "title": "Flight map",
+        "body": "Use Route, Follow and Trail in the floating toolbar at the top of the map, even with the flight card open."
       },
       {
-        "title": "Restarting your game",
-        "body": "Restart now clears all progress, including crew skins and upgrades. Your settings stay. Once synced, the reset applies to every device on this profile."
+        "title": "3D preview in development",
+        "body": "The aircraft can follow a recorded trail. If tracking stops, the preview marks estimated positions and waits for confirmation before showing a landing."
       },
       {
-        "title": "Swipe back to Games",
-        "body": "When you open Tetris, Cargo Drop, TowerJumper or 2048 from Games, swipe back to return to the list."
+        "title": "In-app notifications",
+        "body": "Flight updates appear in a banner at the top. Short confirmations let you know when you copy a link or finish a download."
+      },
+      {
+        "title": "Camera archive",
+        "body": "Tap a saved photo to preview it and zoom in. Open the gallery from the preview, or swipe down to return to the archive."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 351,
+      "versionName": "0.2.351",
+      "title": "What's new in AirTracker 0.2.351",
+      "publishedAt": "2026-12-15T01:35:24Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.351",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.351/jac-air-tracker-0.2.351.apk",
+      "updates": [
+        {
+          "title": "Ramp Shift v2.2",
+          "body": "Choose Wi-Fi only or allow cellular data to download game art and music. If the connection drops, you keep all verified files."
+        },
+        {
+          "title": "Continue on another phone",
+          "body": "Wait for “Cloud saved” before switching phones. Sign in with the same AirTracker profile. If you see two games, compare them and choose which to keep."
+        },
+        {
+          "title": "Daily challenges",
+          "body": "Claim your check-in reward, send a different airport code in Morse each day and earn credits by answering two quiz questions."
+        },
+        {
+          "title": "Daily combo",
+          "body": "Match three symbols in order using cards or play from memory. Upgrade any of the 32 cards to increase flight bonuses and hourly earnings."
+        },
+        {
+          "title": "Surprise boxes",
+          "body": "Open one free box a day. Earn extra boxes at 10 and 20 flights and when you claim your Daily combo reward. Open them before midnight."
+        },
+        {
+          "title": "Flight 27 and tap controls",
+          "body": "Open Flight 27 beside your aircraft name. Try four tap sounds in Settings and turn on vibration for a short buzz with each tap."
+        },
+        {
+          "title": "Restarting your game",
+          "body": "Restart now clears all progress, including crew skins and upgrades. Your settings stay. Once synced, the reset applies to every device on this profile."
+        },
+        {
+          "title": "Swipe back to Games",
+          "body": "When you open Tetris, Cargo Drop, TowerJumper or 2048 from Games, swipe back to return to the list."
+        }
+      ]
+    },
     {
       "versionCode": 350,
       "versionName": "0.2.350",
@@ -108,40 +154,6 @@
         {
           "title": "Tetris",
           "body": "Paused games stay saved until you resume. The music plays once per game."
-        }
-      ]
-    },
-    {
-      "versionCode": 348,
-      "versionName": "0.2.348",
-      "title": "What's new in AirTracker 0.2.348",
-      "publishedAt": "2026-12-11T08:56:02Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.348",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.348/jac-air-tracker-0.2.348.apk",
-      "updates": [
-        {
-          "title": "Arcade games",
-          "body": "Open Games from Home to play Tetris, stack crates in Cargo Drop, or guide a ball through a 3D tower in TowerJumper."
-        },
-        {
-          "title": "Tetris and Snake",
-          "body": "Open the three-dot menu in Tetris to switch to Snake or choose Tetris Theme or Arcade music. Both games use glass buttons with haptic feedback. Snake plays a sound and vibrates when it eats."
-        },
-        {
-          "title": "Ramp Shift Beta career",
-          "body": "Keep dispatching flights across shifts, reach 10 airport ranks, and unlock new aircraft. Upgrade your crew, equipment, and dispatch to earn more credits."
-        },
-        {
-          "title": "Daily rewards and quizzes",
-          "body": "Build a seven-day check-in streak, complete the Daily Turnaround, and earn credits with the Airport Code and Aviation quizzes."
-        },
-        {
-          "title": "Daily boosts and energy upgrades",
-          "body": "Claim a free energy refill and a double-credits boost each day. Spend credits to increase energy capacity or recharge faster."
-        },
-        {
-          "title": "App update notifications",
-          "body": "Improved delivery of new-version alerts while AirTracker is in the background."
         }
       ]
     }
