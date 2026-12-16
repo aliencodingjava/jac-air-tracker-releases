@@ -1,52 +1,66 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 352,
-    "versionName": "0.2.352",
-    "title": "What's new in AirTracker 0.2.352",
-    "publishedAt": "2026-12-15T10:42:33Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.352",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.352/jac-air-tracker-0.2.352.apk",
+    "versionCode": 353,
+    "versionName": "0.2.353",
+    "title": "What's new in AirTracker 0.2.353",
+    "publishedAt": "2026-12-16T16:13:10Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.353",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.353/jac-air-tracker-0.2.353.apk",
     "updates": [
       {
-        "title": "Ramp Shift v2.3",
-        "body": "A new event starts every 3 hours in Live. Choose Computers to compete against 49 pilots labeled “Computer” on the leaderboard."
-      },
-      {
-        "title": "Series and Calendar",
-        "body": "Take on 12 repeatable challenges across three series. Collect each reward to unlock the next challenge, or open Calendar for weekly events and monthly seasons."
-      },
-      {
-        "title": "Pinned flights",
-        "body": "Tap the star on a flight card to pin its route and time in a circle at the top of the board. Unpin it to return the card to the list."
-      },
-      {
-        "title": "Flight stacks",
-        "body": "Tap Landed, Departed or Tomorrow to expand or collapse the stack. In grid view, each flight has its own card, with landed flights highlighted in green."
-      },
-      {
-        "title": "Alerts and JAC flight activity",
-        "body": "Expand an alert to see gate and timing details grouped by flight. Choose a date on the chart to compare arrivals, departures, delays and cancellations."
-      },
-      {
-        "title": "Flight map",
-        "body": "Use Route, Follow and Trail in the floating toolbar at the top of the map, even with the flight card open."
-      },
-      {
-        "title": "3D preview in development",
-        "body": "The aircraft can follow a recorded trail. If tracking stops, the preview marks estimated positions and waits for confirmation before showing a landing."
-      },
-      {
-        "title": "In-app notifications",
-        "body": "Flight updates appear in a banner at the top. Short confirmations let you know when you copy a link or finish a download."
-      },
-      {
-        "title": "Camera archive",
-        "body": "Tap a saved photo to preview it and zoom in. Open the gallery from the preview, or swipe down to return to the archive."
+        "title": "Play (beta)",
+        "body": "Open Play from Home to watch videos and Shorts, listen to music, or catch up on subscriptions. In Library, look below History for airport videos and live webcams."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 352,
+      "versionName": "0.2.352",
+      "title": "What's new in AirTracker 0.2.352",
+      "publishedAt": "2026-12-15T10:42:33Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.352",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.352/jac-air-tracker-0.2.352.apk",
+      "updates": [
+        {
+          "title": "Ramp Shift v2.3",
+          "body": "A new event starts every 3 hours in Live. Choose Computers to compete against 49 pilots labeled “Computer” on the leaderboard."
+        },
+        {
+          "title": "Series and Calendar",
+          "body": "Take on 12 repeatable challenges across three series. Collect each reward to unlock the next challenge, or open Calendar for weekly events and monthly seasons."
+        },
+        {
+          "title": "Pinned flights",
+          "body": "Tap the star on a flight card to pin its route and time in a circle at the top of the board. Unpin it to return the card to the list."
+        },
+        {
+          "title": "Flight stacks",
+          "body": "Tap Landed, Departed or Tomorrow to expand or collapse the stack. In grid view, each flight has its own card, with landed flights highlighted in green."
+        },
+        {
+          "title": "Alerts and JAC flight activity",
+          "body": "Expand an alert to see gate and timing details grouped by flight. Choose a date on the chart to compare arrivals, departures, delays and cancellations."
+        },
+        {
+          "title": "Flight map",
+          "body": "Use Route, Follow and Trail in the floating toolbar at the top of the map, even with the flight card open."
+        },
+        {
+          "title": "3D preview in development",
+          "body": "The aircraft can follow a recorded trail. If tracking stops, the preview marks estimated positions and waits for confirmation before showing a landing."
+        },
+        {
+          "title": "In-app notifications",
+          "body": "Flight updates appear in a banner at the top. Short confirmations let you know when you copy a link or finish a download."
+        },
+        {
+          "title": "Camera archive",
+          "body": "Tap a saved photo to preview it and zoom in. Open the gallery from the preview, or swipe down to return to the archive."
+        }
+      ]
+    },
     {
       "versionCode": 351,
       "versionName": "0.2.351",
@@ -120,40 +134,6 @@
         {
           "title": "Follow the badges",
           "body": "Red badges lead you to unread messages, tasks and rewards. The gold NEW label disappears the first time you open a feature."
-        }
-      ]
-    },
-    {
-      "versionCode": 349,
-      "versionName": "0.2.349",
-      "title": "What's new in AirTracker 0.2.349",
-      "publishedAt": "2026-12-13T10:53:20Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.349",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.349/jac-air-tracker-0.2.349.apk",
-      "updates": [
-        {
-          "title": "Ramp Shift Beta v2.0",
-          "body": "Build your career across 100 levels. Open new routes, collect 32 crew skins and fly everything from a trainer to a UFO."
-        },
-        {
-          "title": "Daily challenges",
-          "body": "Send an airport code in Morse or upgrade the three daily combo cards. Check the badges to see which rewards are ready to collect."
-        },
-        {
-          "title": "Gate Match",
-          "body": "Find matching airport icons behind numbered gates. Choose from 6 to 20 pairs and earn up to three stars on each board."
-        },
-        {
-          "title": "More puzzle sizes",
-          "body": "Play 2048 on boards from 3×3 to 6×6. Choose a board size or difficulty in Fifteen, Mines, Net, Solo and Untangle."
-        },
-        {
-          "title": "Cargo Drop",
-          "body": "Hold a crate for later and swap it back when it fits. The controls now respond with sound and vibration."
-        },
-        {
-          "title": "Tetris",
-          "body": "Paused games stay saved until you resume. The music plays once per game."
         }
       ]
     }
