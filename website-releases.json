@@ -1,20 +1,82 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 354,
-    "versionName": "0.2.354",
-    "title": "What's new in AirTracker 0.2.354",
-    "publishedAt": "2026-12-18T22:12:44Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.354",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.354/jac-air-tracker-0.2.354.apk",
+    "versionCode": 355,
+    "versionName": "0.2.355",
+    "title": "What's new in AirTracker 0.2.355",
+    "publishedAt": "2026-12-22T09:43:52Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.355",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.355/jac-air-tracker-0.2.355.apk",
     "updates": [
       {
-        "title": "Airport parking cameras",
-        "body": "Updated the curb, north and south parking camera image URLs to the airport's new image host to restore online image loading."
+        "title": "Music in Play",
+        "body": "Expand the mini player to see the album cover fill the screen. React with an emoji or see how others feel about the song."
+      },
+      {
+        "title": "Airport shortcuts",
+        "body": "Open Flights, Travel, News and Games from the new Airport section on Home. The wave under the camera clock follows your music."
+      },
+      {
+        "title": "Camera previews",
+        "body": "Tap a round photo on Home to switch between the curb, North Parking and South Parking. The camera reconnects when your connection returns."
+      },
+      {
+        "title": "Flight cards and charts",
+        "body": "Expand a stack without losing your place. Switch between daily and weekly charts to compare airport traffic and temperatures."
+      },
+      {
+        "title": "Your photo, full screen",
+        "body": "Your photo sets the colors in Profile and Edit Profile, even in light mode. Tap a translucent card to edit your details."
+      },
+      {
+        "title": "App icon drawer",
+        "body": "Slide the wooden shutter up to light the shelves and explore the icons. The light and sound follow the drawer as it moves."
+      },
+      {
+        "title": "Glass and dark mode",
+        "body": "Choose a top bar style or a pure black background in dark mode. Menus open above the mini player, and Play controls follow your theme."
+      },
+      {
+        "title": "Sound previews",
+        "body": "Tap play beside an alert sound. A colorful 3D wave moves with the sound and fades away when it stops."
+      },
+      {
+        "title": "More menu translations",
+        "body": "Download or update any of ten language packs in Settings. Badges mark available updates, and a confirmation appears before you delete a pack."
+      },
+      {
+        "title": "Notes in your language",
+        "body": "Folder menus, sorting options and editing tools now follow your language. Your notes stay exactly as you wrote them."
+      },
+      {
+        "title": "Briefing updates",
+        "body": "See when flights and weather were last updated, when the next check is due and when you are viewing saved information."
+      },
+      {
+        "title": "Smaller app download",
+        "body": "The app downloads artwork from the cloud and saves it for offline use. Only missing or changed files need to download again."
+      },
+      {
+        "title": "Smoother playback and navigation",
+        "body": "Shorts load more smoothly as you swipe. We fixed crashes when switching cameras and using Play, and removed the flash when profile photos load."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 354,
+      "versionName": "0.2.354",
+      "title": "What's new in AirTracker 0.2.354",
+      "publishedAt": "2026-12-18T22:12:44Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.354",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.354/jac-air-tracker-0.2.354.apk",
+      "updates": [
+        {
+          "title": "Airport parking cameras",
+          "body": "Updated the curb, north and south parking camera image URLs to the airport's new image host to restore online image loading."
+        }
+      ]
+    },
     {
       "versionCode": 353,
       "versionName": "0.2.353",
@@ -72,48 +134,6 @@
         {
           "title": "Camera archive",
           "body": "Tap a saved photo to preview it and zoom in. Open the gallery from the preview, or swipe down to return to the archive."
-        }
-      ]
-    },
-    {
-      "versionCode": 351,
-      "versionName": "0.2.351",
-      "title": "What's new in AirTracker 0.2.351",
-      "publishedAt": "2026-12-15T01:35:24Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.351",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.351/jac-air-tracker-0.2.351.apk",
-      "updates": [
-        {
-          "title": "Ramp Shift v2.2",
-          "body": "Choose Wi-Fi only or allow cellular data to download game art and music. If the connection drops, you keep all verified files."
-        },
-        {
-          "title": "Continue on another phone",
-          "body": "Wait for “Cloud saved” before switching phones. Sign in with the same AirTracker profile. If you see two games, compare them and choose which to keep."
-        },
-        {
-          "title": "Daily challenges",
-          "body": "Claim your check-in reward, send a different airport code in Morse each day and earn credits by answering two quiz questions."
-        },
-        {
-          "title": "Daily combo",
-          "body": "Match three symbols in order using cards or play from memory. Upgrade any of the 32 cards to increase flight bonuses and hourly earnings."
-        },
-        {
-          "title": "Surprise boxes",
-          "body": "Open one free box a day. Earn extra boxes at 10 and 20 flights and when you claim your Daily combo reward. Open them before midnight."
-        },
-        {
-          "title": "Flight 27 and tap controls",
-          "body": "Open Flight 27 beside your aircraft name. Try four tap sounds in Settings and turn on vibration for a short buzz with each tap."
-        },
-        {
-          "title": "Restarting your game",
-          "body": "Restart now clears all progress, including crew skins and upgrades. Your settings stay. Once synced, the reset applies to every device on this profile."
-        },
-        {
-          "title": "Swipe back to Games",
-          "body": "When you open Tetris, Cargo Drop, TowerJumper or 2048 from Games, swipe back to return to the list."
         }
       ]
     }
