@@ -1,68 +1,98 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 355,
-    "versionName": "0.2.355",
-    "title": "What's new in AirTracker 0.2.355",
-    "publishedAt": "2026-12-22T09:43:52Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.355",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.355/jac-air-tracker-0.2.355.apk",
+    "versionCode": 356,
+    "versionName": "0.2.356",
+    "title": "What's new in JH AirTracker 0.2.356",
+    "publishedAt": "2026-12-23T00:45:49Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.356",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.356/jac-air-tracker-0.2.356.apk",
     "updates": [
       {
-        "title": "Music in Play",
-        "body": "Expand the mini player to see the album cover fill the screen. React with an emoji or see how others feel about the song."
+        "title": "A Winter Holiday Update for Everyone 🎄",
+        "body": "We've been working hard behind the scenes to optimize JH AirTracker and bring you one of our biggest updates yet, just in time for the winter holidays.\n\nFrom smoother animations to smarter airport information, every detail has been carefully improved to make your experience faster, more beautiful and more enjoyable.\n\nThank you for being part of this journey. Your feedback and support help us make JH AirTracker better with every update.\n\nHappy Holidays and safe travels to everyone! ❤️"
       },
       {
-        "title": "Airport shortcuts",
-        "body": "Open Flights, Travel, News and Games from the new Airport section on Home. The wave under the camera clock follows your music."
+        "title": "Airport Intelligence",
+        "body": "Your Welcome screen just got smarter.\n\n• Personalized greetings throughout the day.\n• Remaining flights, delays and upcoming arrivals.\n• Live countdown to the next arrival.\n• Expandable four-day weather forecast.\n• Parking availability with three camera previews.\n• Tap flight information to open Arrivals directly."
       },
       {
-        "title": "Camera previews",
-        "body": "Tap a round photo on Home to switch between the curb, North Parking and South Parking. The camera reconnects when your connection returns."
+        "title": "Redesigned Pinned Flights",
+        "body": "Pinned flights now look like miniature boarding passes, with a photo, perforated edges and compact flight details. Smoother pinning and unpinning animations keep everything in place."
       },
       {
-        "title": "Flight cards and charts",
-        "body": "Expand a stack without losing your place. Switch between daily and weekly charts to compare airport traffic and temperatures."
+        "title": "Smoother Flight Boards",
+        "body": "Improved scrolling across Arrivals and Departures, with reduced shaking, smoother transitions and more consistent spacing."
       },
       {
-        "title": "Your photo, full screen",
-        "body": "Your photo sets the colors in Profile and Edit Profile, even in light mode. Tap a translucent card to edit your details."
-      },
-      {
-        "title": "App icon drawer",
-        "body": "Slide the wooden shutter up to light the shelves and explore the icons. The light and sound follow the drawer as it moves."
-      },
-      {
-        "title": "Glass and dark mode",
-        "body": "Choose a top bar style or a pure black background in dark mode. Menus open above the mini player, and Play controls follow your theme."
-      },
-      {
-        "title": "Sound previews",
-        "body": "Tap play beside an alert sound. A colorful 3D wave moves with the sound and fades away when it stops."
-      },
-      {
-        "title": "More menu translations",
-        "body": "Download or update any of ten language packs in Settings. Badges mark available updates, and a confirmation appears before you delete a pack."
-      },
-      {
-        "title": "Notes in your language",
-        "body": "Folder menus, sorting options and editing tools now follow your language. Your notes stay exactly as you wrote them."
-      },
-      {
-        "title": "Briefing updates",
-        "body": "See when flights and weather were last updated, when the next check is due and when you are viewing saved information."
-      },
-      {
-        "title": "Smaller app download",
-        "body": "The app downloads artwork from the cloud and saves it for offline use. Only missing or changed files need to download again."
-      },
-      {
-        "title": "Smoother playback and navigation",
-        "body": "Shorts load more smoothly as you swipe. We fixed crashes when switching cameras and using Play, and removed the flash when profile photos load."
+        "title": "Language Improvements",
+        "body": "• Italian is now built in.\n• Follow System Language automatically matches your phone’s preferred supported language.\n• Improved translations throughout the app."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 355,
+      "versionName": "0.2.355",
+      "title": "What's new in AirTracker 0.2.355",
+      "publishedAt": "2026-12-22T09:43:52Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.355",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.355/jac-air-tracker-0.2.355.apk",
+      "updates": [
+        {
+          "title": "Music in Play",
+          "body": "Expand the mini player to see the album cover fill the screen. React with an emoji or see how others feel about the song."
+        },
+        {
+          "title": "Airport shortcuts",
+          "body": "Open Flights, Travel, News and Games from the new Airport section on Home. The wave under the camera clock follows your music."
+        },
+        {
+          "title": "Camera previews",
+          "body": "Tap a round photo on Home to switch between the curb, North Parking and South Parking. The camera reconnects when your connection returns."
+        },
+        {
+          "title": "Flight cards and charts",
+          "body": "Expand a stack without losing your place. Switch between daily and weekly charts to compare airport traffic and temperatures."
+        },
+        {
+          "title": "Your photo, full screen",
+          "body": "Your photo sets the colors in Profile and Edit Profile, even in light mode. Tap a translucent card to edit your details."
+        },
+        {
+          "title": "App icon drawer",
+          "body": "Slide the wooden shutter up to light the shelves and explore the icons. The light and sound follow the drawer as it moves."
+        },
+        {
+          "title": "Glass and dark mode",
+          "body": "Choose a top bar style or a pure black background in dark mode. Menus open above the mini player, and Play controls follow your theme."
+        },
+        {
+          "title": "Sound previews",
+          "body": "Tap play beside an alert sound. A colorful 3D wave moves with the sound and fades away when it stops."
+        },
+        {
+          "title": "More menu translations",
+          "body": "Download or update any of ten language packs in Settings. Badges mark available updates, and a confirmation appears before you delete a pack."
+        },
+        {
+          "title": "Notes in your language",
+          "body": "Folder menus, sorting options and editing tools now follow your language. Your notes stay exactly as you wrote them."
+        },
+        {
+          "title": "Briefing updates",
+          "body": "See when flights and weather were last updated, when the next check is due and when you are viewing saved information."
+        },
+        {
+          "title": "Smaller app download",
+          "body": "The app downloads artwork from the cloud and saves it for offline use. Only missing or changed files need to download again."
+        },
+        {
+          "title": "Smoother playback and navigation",
+          "body": "Shorts load more smoothly as you swipe. We fixed crashes when switching cameras and using Play, and removed the flash when profile photos load."
+        }
+      ]
+    },
     {
       "versionCode": 354,
       "versionName": "0.2.354",
@@ -88,52 +118,6 @@
         {
           "title": "Play (beta)",
           "body": "Open Play from Home to watch videos and Shorts, listen to music, or catch up on subscriptions. In Library, look below History for airport videos and live webcams."
-        }
-      ]
-    },
-    {
-      "versionCode": 352,
-      "versionName": "0.2.352",
-      "title": "What's new in AirTracker 0.2.352",
-      "publishedAt": "2026-12-15T10:42:33Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.352",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.352/jac-air-tracker-0.2.352.apk",
-      "updates": [
-        {
-          "title": "Ramp Shift v2.3",
-          "body": "A new event starts every 3 hours in Live. Choose Computers to compete against 49 pilots labeled “Computer” on the leaderboard."
-        },
-        {
-          "title": "Series and Calendar",
-          "body": "Take on 12 repeatable challenges across three series. Collect each reward to unlock the next challenge, or open Calendar for weekly events and monthly seasons."
-        },
-        {
-          "title": "Pinned flights",
-          "body": "Tap the star on a flight card to pin its route and time in a circle at the top of the board. Unpin it to return the card to the list."
-        },
-        {
-          "title": "Flight stacks",
-          "body": "Tap Landed, Departed or Tomorrow to expand or collapse the stack. In grid view, each flight has its own card, with landed flights highlighted in green."
-        },
-        {
-          "title": "Alerts and JAC flight activity",
-          "body": "Expand an alert to see gate and timing details grouped by flight. Choose a date on the chart to compare arrivals, departures, delays and cancellations."
-        },
-        {
-          "title": "Flight map",
-          "body": "Use Route, Follow and Trail in the floating toolbar at the top of the map, even with the flight card open."
-        },
-        {
-          "title": "3D preview in development",
-          "body": "The aircraft can follow a recorded trail. If tracking stops, the preview marks estimated positions and waits for confirmation before showing a landing."
-        },
-        {
-          "title": "In-app notifications",
-          "body": "Flight updates appear in a banner at the top. Short confirmations let you know when you copy a link or finish a download."
-        },
-        {
-          "title": "Camera archive",
-          "body": "Tap a saved photo to preview it and zoom in. Open the gallery from the preview, or swipe down to return to the archive."
         }
       ]
     }
