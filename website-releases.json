@@ -1,36 +1,62 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 356,
-    "versionName": "0.2.356",
-    "title": "What's new in JH AirTracker 0.2.356",
-    "publishedAt": "2026-12-23T00:45:49Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.356",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.356/jac-air-tracker-0.2.356.apk",
+    "versionCode": 358,
+    "versionName": "0.2.358",
+    "title": "What's new in JH AirTracker 0.2.358",
+    "publishedAt": "2026-12-23T11:30:47Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.358",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.358/jac-air-tracker-0.2.358.apk",
     "updates": [
       {
-        "title": "A Winter Holiday Update for Everyone 🎄",
-        "body": "We've been working hard behind the scenes to optimize JH AirTracker and bring you one of our biggest updates yet, just in time for the winter holidays.\n\nFrom smoother animations to smarter airport information, every detail has been carefully improved to make your experience faster, more beautiful and more enjoyable.\n\nThank you for being part of this journey. Your feedback and support help us make JH AirTracker better with every update.\n\nHappy Holidays and safe travels to everyone! ❤️"
+        "title": "Ramp Shift Beta 2.4",
+        "body": "The lights have gone out in Starfall Valley. Join Mila and the crew for a winter festival. Serve hot cocoa, fix the frozen mill and light up the town."
       },
       {
-        "title": "Airport Intelligence",
-        "body": "Your Welcome screen just got smarter.\n\n• Personalized greetings throughout the day.\n• Remaining flights, delays and upcoming arrivals.\n• Live countdown to the next arrival.\n• Expandable four-day weather forecast.\n• Parking availability with three camera previews.\n• Tap flight information to open Arrivals directly."
+        "title": "Your town, your choice",
+        "body": "Choose a co-op for extra keys or a franchise for 50% more town income. Grow four businesses and keep earning while you’re away."
       },
       {
-        "title": "Redesigned Pinned Flights",
-        "body": "Pinned flights now look like miniature boarding passes, with a photo, perforated edges and compact flight details. Smoother pinning and unpinning animations keep everything in place."
+        "title": "A new puzzle every day",
+        "body": "Load cargo, balance parcels, light the runway or send a Morse code message. Check in seven days in a row for a crystal worth 500,000 credits."
       },
       {
-        "title": "Smoother Flight Boards",
-        "body": "Improved scrolling across Arrivals and Departures, with reduced shaking, smoother transitions and more consistent spacing."
-      },
-      {
-        "title": "Language Improvements",
-        "body": "• Italian is now built in.\n• Follow System Language automatically matches your phone’s preferred supported language.\n• Improved translations throughout the app."
+        "title": "A year with the crew",
+        "body": "Follow the crew through four seasons, collect keepsakes and gather by the fire. Explore 100 ranks on the new Career map and see what each promotion unlocks."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 356,
+      "versionName": "0.2.356",
+      "title": "What's new in JH AirTracker 0.2.356",
+      "publishedAt": "2026-12-23T00:45:49Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.356",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.356/jac-air-tracker-0.2.356.apk",
+      "updates": [
+        {
+          "title": "A Winter Holiday Update for Everyone 🎄",
+          "body": "We've been working hard behind the scenes to optimize JH AirTracker and bring you one of our biggest updates yet, just in time for the winter holidays.\n\nFrom smoother animations to smarter airport information, every detail has been carefully improved to make your experience faster, more beautiful and more enjoyable.\n\nThank you for being part of this journey. Your feedback and support help us make JH AirTracker better with every update.\n\nHappy Holidays and safe travels to everyone! ❤️"
+        },
+        {
+          "title": "Airport Intelligence",
+          "body": "Your Welcome screen just got smarter.\n\n• Personalized greetings throughout the day.\n• Remaining flights, delays and upcoming arrivals.\n• Live countdown to the next arrival.\n• Expandable four-day weather forecast.\n• Parking availability with three camera previews.\n• Tap flight information to open Arrivals directly."
+        },
+        {
+          "title": "Redesigned Pinned Flights",
+          "body": "Pinned flights now look like miniature boarding passes, with a photo, perforated edges and compact flight details. Smoother pinning and unpinning animations keep everything in place."
+        },
+        {
+          "title": "Smoother Flight Boards",
+          "body": "Improved scrolling across Arrivals and Departures, with reduced shaking, smoother transitions and more consistent spacing."
+        },
+        {
+          "title": "Language Improvements",
+          "body": "• Italian is now built in.\n• Follow System Language automatically matches your phone’s preferred supported language.\n• Improved translations throughout the app."
+        }
+      ]
+    },
     {
       "versionCode": 355,
       "versionName": "0.2.355",
@@ -104,20 +130,6 @@
         {
           "title": "Airport parking cameras",
           "body": "Updated the curb, north and south parking camera image URLs to the airport's new image host to restore online image loading."
-        }
-      ]
-    },
-    {
-      "versionCode": 353,
-      "versionName": "0.2.353",
-      "title": "What's new in AirTracker 0.2.353",
-      "publishedAt": "2026-12-16T16:13:10Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.353",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.353/jac-air-tracker-0.2.353.apk",
-      "updates": [
-        {
-          "title": "Play (beta)",
-          "body": "Open Play from Home to watch videos and Shorts, listen to music, or catch up on subscriptions. In Library, look below History for airport videos and live webcams."
         }
       ]
     }
