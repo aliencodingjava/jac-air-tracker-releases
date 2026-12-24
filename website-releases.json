@@ -1,32 +1,70 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 358,
-    "versionName": "0.2.358",
-    "title": "What's new in JH AirTracker 0.2.358",
-    "publishedAt": "2026-12-23T11:30:47Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.358",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.358/jac-air-tracker-0.2.358.apk",
+    "versionCode": 359,
+    "versionName": "0.2.359",
+    "title": "What's new in JH AirTracker 0.2.359",
+    "publishedAt": "2026-12-24T11:17:35Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.359",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.359/jac-air-tracker-0.2.359.apk",
     "updates": [
       {
-        "title": "Ramp Shift Beta 2.4",
-        "body": "The lights have gone out in Starfall Valley. Join Mila and the crew for a winter festival. Serve hot cocoa, fix the frozen mill and light up the town."
+        "title": "Ramp Shift 2.5",
+        "body": "Ramp Shift has a new look. Put your aircraft or crew member on the runway stage. Open upgrades and skins with one tap. The redesigned Crew office shows who’s on duty and what each assignment earns."
       },
       {
-        "title": "Your town, your choice",
-        "body": "Choose a co-op for extra keys or a franchise for 50% more town income. Grow four businesses and keep earning while you’re away."
+        "title": "Clear the runway",
+        "body": "Open My airport → Runway puzzle. Drag 3D tugs out of the way and guide the gold jet to the green lights in 60 seconds. Try a different layout every day for 28 days."
       },
       {
-        "title": "A new puzzle every day",
-        "body": "Load cargo, balance parcels, light the runway or send a Morse code message. Check in seven days in a row for a crystal worth 500,000 credits."
+        "title": "Summer and winter in the Tetons",
+        "body": "The Flights card on Home changes with the season and your light or dark theme. All four views are available offline after download."
       },
       {
-        "title": "A year with the crew",
-        "body": "Follow the crew through four seasons, collect keepsakes and gather by the fire. Explore 100 ranks on the new Career map and see what each promotion unlocks."
+        "title": "Clear skies after sunset",
+        "body": "Welcome and Briefing now follow sunrise and sunset at Jackson Hole Airport. On clear evenings, a moon replaces the sun automatically."
+      },
+      {
+        "title": "Weather on the flight board",
+        "body": "The Flights banner and Weather Alerts now show the same conditions, even when daylight changes between weather reports."
+      },
+      {
+        "title": "Shared videos in Play",
+        "body": "Browse shared videos and post your own links from your profile. When you tap Play, your video loads first while browsing pauses."
+      },
+      {
+        "title": "A lighter download",
+        "body": "More artwork, game effects and alert sounds now download separately. The app keeps them offline and only fetches new or changed files."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 358,
+      "versionName": "0.2.358",
+      "title": "What's new in JH AirTracker 0.2.358",
+      "publishedAt": "2026-12-23T11:30:47Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.358",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.358/jac-air-tracker-0.2.358.apk",
+      "updates": [
+        {
+          "title": "Ramp Shift Beta 2.4",
+          "body": "The lights have gone out in Starfall Valley. Join Mila and the crew for a winter festival. Serve hot cocoa, fix the frozen mill and light up the town."
+        },
+        {
+          "title": "Your town, your choice",
+          "body": "Choose a co-op for extra keys or a franchise for 50% more town income. Grow four businesses and keep earning while you’re away."
+        },
+        {
+          "title": "A new puzzle every day",
+          "body": "Load cargo, balance parcels, light the runway or send a Morse code message. Check in seven days in a row for a crystal worth 500,000 credits."
+        },
+        {
+          "title": "A year with the crew",
+          "body": "Follow the crew through four seasons, collect keepsakes and gather by the fire. Explore 100 ranks on the new Career map and see what each promotion unlocks."
+        }
+      ]
+    },
     {
       "versionCode": 356,
       "versionName": "0.2.356",
@@ -116,20 +154,6 @@
         {
           "title": "Smoother playback and navigation",
           "body": "Shorts load more smoothly as you swipe. We fixed crashes when switching cameras and using Play, and removed the flash when profile photos load."
-        }
-      ]
-    },
-    {
-      "versionCode": 354,
-      "versionName": "0.2.354",
-      "title": "What's new in AirTracker 0.2.354",
-      "publishedAt": "2026-12-18T22:12:44Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.354",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.354/jac-air-tracker-0.2.354.apk",
-      "updates": [
-        {
-          "title": "Airport parking cameras",
-          "body": "Updated the curb, north and south parking camera image URLs to the airport's new image host to restore online image loading."
         }
       ]
     }
