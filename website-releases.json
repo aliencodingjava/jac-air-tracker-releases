@@ -1,44 +1,70 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 359,
-    "versionName": "0.2.359",
-    "title": "What's new in JH AirTracker 0.2.359",
-    "publishedAt": "2026-12-24T11:17:35Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.359",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.359/jac-air-tracker-0.2.359.apk",
+    "versionCode": 360,
+    "versionName": "0.2.360",
+    "title": "What's new in JH AirTracker 0.2.360",
+    "publishedAt": "2026-12-27T14:26:51Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.360",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.360/jac-air-tracker-0.2.360.apk",
     "updates": [
       {
-        "title": "Ramp Shift 2.5",
-        "body": "Ramp Shift has a new look. Put your aircraft or crew member on the runway stage. Open upgrades and skins with one tap. The redesigned Crew office shows who’s on duty and what each assignment earns."
+        "title": "New game · Teton Valley Farm",
+        "body": "Play Valley Trail or County Fair in Games."
       },
       {
-        "title": "Clear the runway",
-        "body": "Open My airport → Runway puzzle. Drag 3D tugs out of the way and guide the gold jet to the green lights in 60 seconds. Try a different layout every day for 28 days."
+        "title": "Farm progress",
+        "body": "Sign in to save your farm across devices."
       },
       {
-        "title": "Summer and winter in the Tetons",
-        "body": "The Flights card on Home changes with the season and your light or dark theme. All four views are available offline after download."
+        "title": "Ramp Shift music",
+        "body": "Listen to two new tracks in the playlist."
       },
       {
-        "title": "Clear skies after sunset",
-        "body": "Welcome and Briefing now follow sunrise and sunset at Jackson Hole Airport. On clear evenings, a moon replaces the sun automatically."
-      },
-      {
-        "title": "Weather on the flight board",
-        "body": "The Flights banner and Weather Alerts now show the same conditions, even when daylight changes between weather reports."
-      },
-      {
-        "title": "Shared videos in Play",
-        "body": "Browse shared videos and post your own links from your profile. When you tap Play, your video loads first while browsing pauses."
-      },
-      {
-        "title": "A lighter download",
-        "body": "More artwork, game effects and alert sounds now download separately. The app keeps them offline and only fetches new or changed files."
+        "title": "Faster loading and fixes",
+        "body": "Games opens more smoothly. We fixed a blank field that could appear while the farm loaded."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 359,
+      "versionName": "0.2.359",
+      "title": "What's new in JH AirTracker 0.2.359",
+      "publishedAt": "2026-12-24T11:17:35Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.359",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.359/jac-air-tracker-0.2.359.apk",
+      "updates": [
+        {
+          "title": "Ramp Shift 2.5",
+          "body": "Ramp Shift has a new look. Put your aircraft or crew member on the runway stage. Open upgrades and skins with one tap. The redesigned Crew office shows who’s on duty and what each assignment earns."
+        },
+        {
+          "title": "Clear the runway",
+          "body": "Open My airport → Runway puzzle. Drag 3D tugs out of the way and guide the gold jet to the green lights in 60 seconds. Try a different layout every day for 28 days."
+        },
+        {
+          "title": "Summer and winter in the Tetons",
+          "body": "The Flights card on Home changes with the season and your light or dark theme. All four views are available offline after download."
+        },
+        {
+          "title": "Clear skies after sunset",
+          "body": "Welcome and Briefing now follow sunrise and sunset at Jackson Hole Airport. On clear evenings, a moon replaces the sun automatically."
+        },
+        {
+          "title": "Weather on the flight board",
+          "body": "The Flights banner and Weather Alerts now show the same conditions, even when daylight changes between weather reports."
+        },
+        {
+          "title": "Shared videos in Play",
+          "body": "Browse shared videos and post your own links from your profile. When you tap Play, your video loads first while browsing pauses."
+        },
+        {
+          "title": "A lighter download",
+          "body": "More artwork, game effects and alert sounds now download separately. The app keeps them offline and only fetches new or changed files."
+        }
+      ]
+    },
     {
       "versionCode": 358,
       "versionName": "0.2.358",
@@ -92,68 +118,6 @@
         {
           "title": "Language Improvements",
           "body": "• Italian is now built in.\n• Follow System Language automatically matches your phone’s preferred supported language.\n• Improved translations throughout the app."
-        }
-      ]
-    },
-    {
-      "versionCode": 355,
-      "versionName": "0.2.355",
-      "title": "What's new in AirTracker 0.2.355",
-      "publishedAt": "2026-12-22T09:43:52Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.355",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.355/jac-air-tracker-0.2.355.apk",
-      "updates": [
-        {
-          "title": "Music in Play",
-          "body": "Expand the mini player to see the album cover fill the screen. React with an emoji or see how others feel about the song."
-        },
-        {
-          "title": "Airport shortcuts",
-          "body": "Open Flights, Travel, News and Games from the new Airport section on Home. The wave under the camera clock follows your music."
-        },
-        {
-          "title": "Camera previews",
-          "body": "Tap a round photo on Home to switch between the curb, North Parking and South Parking. The camera reconnects when your connection returns."
-        },
-        {
-          "title": "Flight cards and charts",
-          "body": "Expand a stack without losing your place. Switch between daily and weekly charts to compare airport traffic and temperatures."
-        },
-        {
-          "title": "Your photo, full screen",
-          "body": "Your photo sets the colors in Profile and Edit Profile, even in light mode. Tap a translucent card to edit your details."
-        },
-        {
-          "title": "App icon drawer",
-          "body": "Slide the wooden shutter up to light the shelves and explore the icons. The light and sound follow the drawer as it moves."
-        },
-        {
-          "title": "Glass and dark mode",
-          "body": "Choose a top bar style or a pure black background in dark mode. Menus open above the mini player, and Play controls follow your theme."
-        },
-        {
-          "title": "Sound previews",
-          "body": "Tap play beside an alert sound. A colorful 3D wave moves with the sound and fades away when it stops."
-        },
-        {
-          "title": "More menu translations",
-          "body": "Download or update any of ten language packs in Settings. Badges mark available updates, and a confirmation appears before you delete a pack."
-        },
-        {
-          "title": "Notes in your language",
-          "body": "Folder menus, sorting options and editing tools now follow your language. Your notes stay exactly as you wrote them."
-        },
-        {
-          "title": "Briefing updates",
-          "body": "See when flights and weather were last updated, when the next check is due and when you are viewing saved information."
-        },
-        {
-          "title": "Smaller app download",
-          "body": "The app downloads artwork from the cloud and saves it for offline use. Only missing or changed files need to download again."
-        },
-        {
-          "title": "Smoother playback and navigation",
-          "body": "Shorts load more smoothly as you swipe. We fixed crashes when switching cameras and using Play, and removed the flash when profile photos load."
         }
       ]
     }
