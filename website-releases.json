@@ -1,32 +1,50 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 361,
-    "versionName": "0.2.361",
-    "title": "What's new in JH AirTracker 0.2.361",
-    "publishedAt": "2026-12-29T13:45:01Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.361",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.361/jac-air-tracker-0.2.361.apk",
+    "versionCode": 362,
+    "versionName": "0.2.362",
+    "title": "What's new in JH AirTracker 0.2.362",
+    "publishedAt": "2026-12-29T19:44:28Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.362",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.362/jac-air-tracker-0.2.362.apk",
     "updates": [
       {
-        "title": "New game release · Teton Valley Farm 3D",
-        "body": "Explore the valley in 3D with new models made in Blender. Visit the watermill, the fishing lake and the mountain town."
+        "title": "Arrivals and departures at a glance",
+        "body": "The welcome screen now shows remaining arrivals and departures separately. You can still see delayed flights, arrivals due within 30 minutes and the countdown to the next arrival."
       },
       {
-        "title": "Walk and drive",
-        "body": "Switch between first-person and third-person views, take the farm truck into town or try the off-road track."
-      },
-      {
-        "title": "Life on the farm",
-        "body": "Feed your animals in the pen, watch the grass grow when it rains and follow the mill tips to make new products."
-      },
-      {
-        "title": "Download the farm once",
-        "body": "The 3D models and textures download when you first open the farm. You can play offline afterward."
+        "title": "Teton Valley Farm 3D",
+        "body": "Find the new game under Games. Explore a farm built with Blender models, walk around the valley or drive into town. Download the farm once to play offline."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 361,
+      "versionName": "0.2.361",
+      "title": "What's new in JH AirTracker 0.2.361",
+      "publishedAt": "2026-12-29T13:45:01Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.361",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.361/jac-air-tracker-0.2.361.apk",
+      "updates": [
+        {
+          "title": "New game release · Teton Valley Farm 3D",
+          "body": "Explore the valley in 3D with new models made in Blender. Visit the watermill, the fishing lake and the mountain town."
+        },
+        {
+          "title": "Walk and drive",
+          "body": "Switch between first-person and third-person views, take the farm truck into town or try the off-road track."
+        },
+        {
+          "title": "Life on the farm",
+          "body": "Feed your animals in the pen, watch the grass grow when it rains and follow the mill tips to make new products."
+        },
+        {
+          "title": "Download the farm once",
+          "body": "The 3D models and textures download when you first open the farm. You can play offline afterward."
+        }
+      ]
+    },
     {
       "versionCode": 360,
       "versionName": "0.2.360",
@@ -88,32 +106,6 @@
         {
           "title": "A lighter download",
           "body": "More artwork, game effects and alert sounds now download separately. The app keeps them offline and only fetches new or changed files."
-        }
-      ]
-    },
-    {
-      "versionCode": 358,
-      "versionName": "0.2.358",
-      "title": "What's new in JH AirTracker 0.2.358",
-      "publishedAt": "2026-12-23T11:30:47Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.358",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.358/jac-air-tracker-0.2.358.apk",
-      "updates": [
-        {
-          "title": "Ramp Shift Beta 2.4",
-          "body": "The lights have gone out in Starfall Valley. Join Mila and the crew for a winter festival. Serve hot cocoa, fix the frozen mill and light up the town."
-        },
-        {
-          "title": "Your town, your choice",
-          "body": "Choose a co-op for extra keys or a franchise for 50% more town income. Grow four businesses and keep earning while you’re away."
-        },
-        {
-          "title": "A new puzzle every day",
-          "body": "Load cargo, balance parcels, light the runway or send a Morse code message. Check in seven days in a row for a crystal worth 500,000 credits."
-        },
-        {
-          "title": "A year with the crew",
-          "body": "Follow the crew through four seasons, collect keepsakes and gather by the fire. Explore 100 ranks on the new Career map and see what each promotion unlocks."
         }
       ]
     }
