@@ -1,32 +1,58 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 360,
-    "versionName": "0.2.360",
-    "title": "What's new in JH AirTracker 0.2.360",
-    "publishedAt": "2026-12-27T14:26:51Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.360",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.360/jac-air-tracker-0.2.360.apk",
+    "versionCode": 361,
+    "versionName": "0.2.361",
+    "title": "What's new in JH AirTracker 0.2.361",
+    "publishedAt": "2026-12-29T13:45:01Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.361",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.361/jac-air-tracker-0.2.361.apk",
     "updates": [
       {
-        "title": "New game · Teton Valley Farm",
-        "body": "Play Valley Trail or County Fair in Games."
+        "title": "New game release · Teton Valley Farm 3D",
+        "body": "Explore the valley in 3D with new models made in Blender. Visit the watermill, the fishing lake and the mountain town."
       },
       {
-        "title": "Farm progress",
-        "body": "Sign in to save your farm across devices."
+        "title": "Walk and drive",
+        "body": "Switch between first-person and third-person views, take the farm truck into town or try the off-road track."
       },
       {
-        "title": "Ramp Shift music",
-        "body": "Listen to two new tracks in the playlist."
+        "title": "Life on the farm",
+        "body": "Feed your animals in the pen, watch the grass grow when it rains and follow the mill tips to make new products."
       },
       {
-        "title": "Faster loading and fixes",
-        "body": "Games opens more smoothly. We fixed a blank field that could appear while the farm loaded."
+        "title": "Download the farm once",
+        "body": "The 3D models and textures download when you first open the farm. You can play offline afterward."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 360,
+      "versionName": "0.2.360",
+      "title": "What's new in JH AirTracker 0.2.360",
+      "publishedAt": "2026-12-27T14:26:51Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.360",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.360/jac-air-tracker-0.2.360.apk",
+      "updates": [
+        {
+          "title": "New game · Teton Valley Farm",
+          "body": "Play Valley Trail or County Fair in Games."
+        },
+        {
+          "title": "Farm progress",
+          "body": "Sign in to save your farm across devices."
+        },
+        {
+          "title": "Ramp Shift music",
+          "body": "Listen to two new tracks in the playlist."
+        },
+        {
+          "title": "Faster loading and fixes",
+          "body": "Games opens more smoothly. We fixed a blank field that could appear while the farm loaded."
+        }
+      ]
+    },
     {
       "versionCode": 359,
       "versionName": "0.2.359",
@@ -88,36 +114,6 @@
         {
           "title": "A year with the crew",
           "body": "Follow the crew through four seasons, collect keepsakes and gather by the fire. Explore 100 ranks on the new Career map and see what each promotion unlocks."
-        }
-      ]
-    },
-    {
-      "versionCode": 356,
-      "versionName": "0.2.356",
-      "title": "What's new in JH AirTracker 0.2.356",
-      "publishedAt": "2026-12-23T00:45:49Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.356",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.356/jac-air-tracker-0.2.356.apk",
-      "updates": [
-        {
-          "title": "A Winter Holiday Update for Everyone 🎄",
-          "body": "We've been working hard behind the scenes to optimize JH AirTracker and bring you one of our biggest updates yet, just in time for the winter holidays.\n\nFrom smoother animations to smarter airport information, every detail has been carefully improved to make your experience faster, more beautiful and more enjoyable.\n\nThank you for being part of this journey. Your feedback and support help us make JH AirTracker better with every update.\n\nHappy Holidays and safe travels to everyone! ❤️"
-        },
-        {
-          "title": "Airport Intelligence",
-          "body": "Your Welcome screen just got smarter.\n\n• Personalized greetings throughout the day.\n• Remaining flights, delays and upcoming arrivals.\n• Live countdown to the next arrival.\n• Expandable four-day weather forecast.\n• Parking availability with three camera previews.\n• Tap flight information to open Arrivals directly."
-        },
-        {
-          "title": "Redesigned Pinned Flights",
-          "body": "Pinned flights now look like miniature boarding passes, with a photo, perforated edges and compact flight details. Smoother pinning and unpinning animations keep everything in place."
-        },
-        {
-          "title": "Smoother Flight Boards",
-          "body": "Improved scrolling across Arrivals and Departures, with reduced shaking, smoother transitions and more consistent spacing."
-        },
-        {
-          "title": "Language Improvements",
-          "body": "• Italian is now built in.\n• Follow System Language automatically matches your phone’s preferred supported language.\n• Improved translations throughout the app."
         }
       ]
     }
