@@ -1,24 +1,46 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "versionCode": 362,
-    "versionName": "0.2.362",
-    "title": "What's new in JH AirTracker 0.2.362",
-    "publishedAt": "2026-12-29T19:44:28Z",
-    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.362",
-    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.362/jac-air-tracker-0.2.362.apk",
+    "versionCode": 363,
+    "versionName": "0.2.363",
+    "title": "What's new in JH AirTracker 0.2.363",
+    "publishedAt": "2026-12-31T11:53:03Z",
+    "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.363",
+    "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.363/jac-air-tracker-0.2.363.apk",
     "updates": [
       {
-        "title": "Arrivals and departures at a glance",
-        "body": "The welcome screen now shows remaining arrivals and departures separately. You can still see delayed flights, arrivals due within 30 minutes and the countdown to the next arrival."
+        "title": "Houston flights and arrival times",
+        "body": "Houston Intercontinental (IAH) and Hobby (HOU) now stay separate. A confirmed Jackson arrival keeps its actual time even when a flight tracker still shows an estimate."
       },
       {
-        "title": "Teton Valley Farm 3D",
-        "body": "Find the new game under Games. Explore a farm built with Blender models, walk around the valley or drive into town. Download the farm once to play offline."
+        "title": "A full week in Alerts",
+        "body": "Flight Activity opens with stacked arrivals and departures from Monday through Sunday. Switch to side-by-side bars or explore a single day. Markers distinguish estimates from saved counts."
+      },
+      {
+        "title": "Choose when to download games",
+        "body": "Teton Valley Farm and Ramp Shift wait for you to tap Download. Explore the updated farm, drive to Pine Forest and visit the castle. Verified files are reused when you update."
       }
     ]
   },
   "previous": [
+    {
+      "versionCode": 362,
+      "versionName": "0.2.362",
+      "title": "What's new in JH AirTracker 0.2.362",
+      "publishedAt": "2026-12-29T19:44:28Z",
+      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.362",
+      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.362/jac-air-tracker-0.2.362.apk",
+      "updates": [
+        {
+          "title": "Arrivals and departures at a glance",
+          "body": "The welcome screen now shows remaining arrivals and departures separately. You can still see delayed flights, arrivals due within 30 minutes and the countdown to the next arrival."
+        },
+        {
+          "title": "Teton Valley Farm 3D",
+          "body": "Find the new game under Games. Explore a farm built with Blender models, walk around the valley or drive into town. Download the farm once to play offline."
+        }
+      ]
+    },
     {
       "versionCode": 361,
       "versionName": "0.2.361",
@@ -68,44 +90,6 @@
         {
           "title": "Faster loading and fixes",
           "body": "Games opens more smoothly. We fixed a blank field that could appear while the farm loaded."
-        }
-      ]
-    },
-    {
-      "versionCode": 359,
-      "versionName": "0.2.359",
-      "title": "What's new in JH AirTracker 0.2.359",
-      "publishedAt": "2026-12-24T11:17:35Z",
-      "releaseUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/tag/v0.2.359",
-      "apkUrl": "https://github.com/aliencodingjava/jac-air-tracker-releases/releases/download/v0.2.359/jac-air-tracker-0.2.359.apk",
-      "updates": [
-        {
-          "title": "Ramp Shift 2.5",
-          "body": "Ramp Shift has a new look. Put your aircraft or crew member on the runway stage. Open upgrades and skins with one tap. The redesigned Crew office shows who’s on duty and what each assignment earns."
-        },
-        {
-          "title": "Clear the runway",
-          "body": "Open My airport → Runway puzzle. Drag 3D tugs out of the way and guide the gold jet to the green lights in 60 seconds. Try a different layout every day for 28 days."
-        },
-        {
-          "title": "Summer and winter in the Tetons",
-          "body": "The Flights card on Home changes with the season and your light or dark theme. All four views are available offline after download."
-        },
-        {
-          "title": "Clear skies after sunset",
-          "body": "Welcome and Briefing now follow sunrise and sunset at Jackson Hole Airport. On clear evenings, a moon replaces the sun automatically."
-        },
-        {
-          "title": "Weather on the flight board",
-          "body": "The Flights banner and Weather Alerts now show the same conditions, even when daylight changes between weather reports."
-        },
-        {
-          "title": "Shared videos in Play",
-          "body": "Browse shared videos and post your own links from your profile. When you tap Play, your video loads first while browsing pauses."
-        },
-        {
-          "title": "A lighter download",
-          "body": "More artwork, game effects and alert sounds now download separately. The app keeps them offline and only fetches new or changed files."
         }
       ]
     }
